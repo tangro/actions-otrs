@@ -26,10 +26,10 @@
     "node-fetch": "3.3.2"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "@vercel/ncc": "0.45.0",
+    "@types/node": "26.6.12",
+    "@vercel/ncc": "0.45.1",
     "ejs": "7.0.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "7.0.2"
   }
 }
